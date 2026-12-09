@@ -24,7 +24,7 @@ concurrency:
 jobs:
   # Build job
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # pinned: rmagick 4.x needs ImageMagick 6
     env:
       JEKYLL_ENV: production
     steps:
